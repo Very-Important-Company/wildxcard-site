@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WILD×CARD - Roguelike Card Game for iPhone and iPad</title>
+  <meta name="description" content="A roguelike card battle where cards meet chaos. Ten cards, pick five, stack 117 wild cards, outscore the AI. Black Hole deck free; $9.99 unlocks all ten.">
+  <link rel="canonical" href="https://wildxcard.veryimportant.company/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WILD×CARD">
+  <meta property="og:title" content="WILD×CARD - Roguelike Card Game for iPhone and iPad">
+  <meta property="og:description" content="A roguelike card battle where cards meet chaos. Ten cards, pick five, stack 117 wild cards, outscore the AI. Black Hole deck free; $9.99 unlocks all ten.">
+  <meta property="og:url" content="https://wildxcard.veryimportant.company/">
+  <meta property="og:image" content="https://wildxcard.veryimportant.company/images/wildxcard-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WILD×CARD app icon: five dark cards fanned on a purple, teal and slate field, the upright centre card carrying an orange-gold star and the WILD×CARD wordmark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WILD×CARD - Roguelike Card Game for iPhone and iPad">
+  <meta name="twitter:description" content="A roguelike card battle where cards meet chaos. Ten cards, pick five, stack 117 wild cards, outscore the AI. Black Hole deck free; $9.99 unlocks all ten.">
+  <meta name="twitter:image" content="https://wildxcard.veryimportant.company/images/wildxcard-og.jpg">
+
+  <meta name="theme-color" content="#1b1e23">
+  <link rel="icon" href="assets/wildxcard-icon.png" type="image/png" sizes="256x256">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+
+  <!-- Structured data: who makes it, what it is, and the FAQ further down (answers kept identical to the visible text). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://wildxcard.veryimportant.company/#organization",
+    "name": "Very Important Company Inc",
+    "url": "https://veryimportant.company/",
+    "logo": "https://veryimportant.company/assets/favicon.png",
+    "description": "Indie app developer and maker of WILD×CARD, a roguelike card battle for iPhone and iPad."
+  }
+  </script>
+  <!-- TODO(founder): add your social / developer-profile links here as "sameAs": ["https://…"] once you want them public. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WILD×CARD",
+    "alternateName": "WILDxCARD",
+    "description": "A single-player roguelike card battle where cards meet chaos. Ten cards on a shared 2×5 board, pick five, stack wild effects and outscore the AI. The Black Hole deck is free; Full Unlock is a one-time $9.99 purchase that opens the other nine decks.",
+    "applicationCategory": "GameApplication",
+    "genre": "Card",
+    "operatingSystem": "iOS 17.6 or later (iPhone and iPad)",
+    "softwareVersion": "1.4.2",
+    "datePublished": "2026-08-23",
+    "url": "https://wildxcard.veryimportant.company/",
+    "downloadUrl": "https://apps.apple.com/app/wildxcard/id6784716100",
+    "image": "https://wildxcard.veryimportant.company/images/wildxcard-og.jpg",
+    "screenshot": [
+      "https://wildxcard.veryimportant.company/images/wildxcard-table.jpg",
+      "https://wildxcard.veryimportant.company/images/wildxcard-score.jpg",
+      "https://wildxcard.veryimportant.company/images/wildxcard-match-won.jpg"
+    ],
+    "publisher": { "@id": "https://wildxcard.veryimportant.company/#organization" },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Black Hole deck",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://wildxcard.veryimportant.company/",
+        "availability": "https://schema.org/InStock",
+        "description": "The Black Hole deck with its twelve wild cards, and the whole loop: ten-match runs, endless mode, upgrades, missions and mildcards."
+      },
+      { "@type": "Offer", "name": "Full Unlock", "price": "9.99", "priceCurrency": "USD", "url": "https://wildxcard.veryimportant.company/pricing/", "description": "One-time purchase. Unlocks the Slime and Magic decks immediately and makes the other seven decks earnable through play." }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is WILD×CARD free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The Black Hole deck is free, like a demo. Full Unlock is a one-time $9.99 purchase that unlocks Slime and Magic immediately and lets you earn the other seven decks through play. No subscription, no ads." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it multiplayer?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. It's single-player against an AI, with a Game Center leaderboard for high scores." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this poker? Is there betting?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No betting, no chips, no real money. Poker-style hands are just the scoring: a pair pays ×2, five of a kind pays ×8. COIN FLIP's jackpot means instantly hitting the target score." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an internet connection?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. You can play offline. Leaderboards, achievements and iCloud save sync need Game Center and a connection." }
+      },
+      {
+        "@type": "Question",
+        "name": "What's a wild card?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A power you carry through a run. Each deck has its own wilds; they fire at Board, Hand, Score or Bank timing and have three levels. You keep three active and up to six in your collection." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a Mac or Android version?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Not yet. A dedicated Mac version is in progress, and Android and PC are in development. WILD×CARD is on the App Store for iPhone and iPad today." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html">
+      <img src="assets/wildxcard-icon.png" alt="" width="32" height="32">
+      <span class="brand-name">WILD×CARD</span>
+    </a>
+    <nav aria-label="Site">
+      <details class="menu">
+        <summary>Menu</summary>
+        <ul>
+          <li><a href="pricing/">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="changelog/">Changelog</a></li>
+          <li><a href="roguelike-card-game/">Compare</a></li>
+        </ul>
+      </details>
+      <ul class="nav-links">
+        <li><a href="pricing/">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="changelog/">Changelog</a></li>
+        <li><a href="roguelike-card-game/">Compare</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/wildxcard/id6784716100"><span class="btn-long">Get it on the </span>App Store</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">A roguelike card game for iPhone and iPad</p>
+        <h1 id="hero-title">WILD×CARD</h1>
+        <p class="lede">Cards meet chaos.</p>
+        <p>Ten cards land on a shared 2×5 board. Pick any five, play a poker-style hand, and let your wild cards rearrange the table, block the AI and multiply the score. There is no final boss, only escalation.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/wildxcard/id6784716100">Get it on the App Store</a>
+          <a class="btn btn-ghost" href="pricing/">See pricing</a>
+        </div>
+        <p class="fine">The Black Hole deck is free. One $9.99 unlock opens all ten decks. No ads, no subscription.</p>
+        <p class="version-line"><strong>v1.4.2</strong>, updated <time datetime="2026-11-08">8 November 2026</time> · iOS 17.6 or later · landscape</p>
+        <!-- TODO(founder): ratings line. The App Store count is still tiny (single digits per storefront); add "★ 4.8 · N ratings" once it is meaningful. -->
+      </div>
+      <div class="hero-art">
+        <img class="shot" src="images/wildxcard-table.jpg" width="1100" height="507" fetchpriority="high" decoding="async" alt="The WILD×CARD table in landscape: two rows of five dark cards on a pastel purple and pink field. The AI's row on top carries Black Hole and Nature cards; your row below glows orange with wild effects stacked on the right. Match 4, target 1,400.">
+      </div>
+    </div>
+  </section>
+
+  <section class="lift" aria-labelledby="fit-title">
+    <div class="wrap">
+      <h2 id="fit-title">For people who like the math, not the meta</h2>
+      <p class="lede">Poker hands are the scoring engine, not the game. No packs to open, no rare cards to chase, no season pass. Just you, the AI, and a table that compounds every match.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>It's for you if…</h3>
+          <ul>
+            <li>You like poker hands but have no interest in betting.</li>
+            <li>You've sunk evenings into deckbuilders and want one that fits a phone in landscape.</li>
+            <li>You enjoy watching a multiplier stack until the number goes sideways.</li>
+            <li>You're fine with a mascot who thinks the game is about him.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>It's not for you if…</h3>
+          <ul>
+            <li>You want multiplayer or PvP. This is single-player against an AI.</li>
+            <li>You want a story with an ending. There's no final boss.</li>
+            <li>You like free-to-play treadmills: energy, ads, gacha. There are none.</li>
+            <li>You want every deck for free. Nine of the ten need the one-time unlock.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="loop-title">
+    <div class="wrap feature">
+      <div>
+        <h2 id="loop-title">Ten cards. Pick five.</h2>
+        <p class="lede">Each round deals five cards to your row and five to the AI's. Pick any five from the board; the hand you make sets the multiplier, and who owns the cards sets the rest.</p>
+        <div class="grid grid-4 ranks">
+          <div class="card rank"><span class="mult">×2</span><span class="name">Pair</span></div>
+          <div class="card rank"><span class="mult">×3</span><span class="name">2 Pair</span></div>
+          <div class="card rank"><span class="mult">×3</span><span class="name">3 OAK</span></div>
+          <div class="card rank"><span class="mult">×4</span><span class="name">Full House</span></div>
+          <div class="card rank"><span class="mult">×7</span><span class="name">Straight</span></div>
+          <div class="card rank"><span class="mult">×6</span><span class="name">4 OAK</span></div>
+          <div class="card rank"><span class="mult">×8</span><span class="name">5 OAK</span></div>
+          <div class="card rank"><span class="mult">×1</span><span class="name">High Card</span></div>
+        </div>
+        <p class="fine">All five cards yours: ownership ×2.0. Every AI card in your hand costs −0.1. Wild bonuses stack on top.</p>
+      </div>
+      <img class="shot" src="images/wildxcard-score.jpg" width="1100" height="507" loading="lazy" decoding="async" alt="The score breakdown over the table: 12 + 8 + 8 + 8 + 12 makes 48 base, × 8.9 ownership makes 427, then × 4 full house and × 1.3 wild bonus for 1,878 points.">
+    </div>
+  </section>
+
+  <section class="lift" aria-labelledby="wilds-title">
+    <div class="wrap">
+      <h2 id="wilds-title">117 wild cards. Each with three levels.</h2>
+      <p class="lede">Wild cards are the roguelike part. You draw them after wins, keep three active, and upgrade them with XP between rounds. The AI is building a collection too.</p>
+      <div class="stats">
+        <div class="stat"><b>117</b><span>wild cards</span></div>
+        <div class="stat"><b>10</b><span>decks, each with its own wilds</span></div>
+        <div class="stat"><b>3</b><span>levels per wild</span></div>
+        <div class="stat"><b>13</b><span>mildcards that stack</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top: 18px;">
+        <ul class="ticks">
+          <li><strong>72 standard wilds</strong> rearrange the board, protect your cards, block the AI's and bend the numbers. SAWED IN HALF, MOAT, LUCKY 7, IS THIS YOUR CARD?</li>
+          <li><strong>45 multiplier wilds</strong> boost hand rank, ownership, power, value or escalation. Five per deck, each with a deck-specific twist.</li>
+          <li><strong>Three active, six held.</strong> Bench a wild, swap it in before a match, or sacrifice one so the new one inherits its level − 1.</li>
+        </ul>
+        <ul class="ticks">
+          <li><strong>Mildcards</strong> are run-long collectibles with no stacking cap: SQUARED, ECHO, HIGH WATER MARK, STREAK, PRIME, POLARITY.</li>
+          <li><strong>Four missions per match,</strong> generated fresh, pay the XP that funds upgrades, rerolls and bonus draws.</li>
+          <li><strong>Six difficulty tiers,</strong> from CHILL (the AI doesn't take a turn) to PURE CHAOS (everything re-rolls every three matches).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="decks-title">
+    <div class="wrap">
+      <h2 id="decks-title">Pick a deck. It picks your powers.</h2>
+      <p class="lede">Every deck is a theme, a look, and its own wild cards. Slime absorbs the AI's cards; Glitch bans their hand types; Medieval protects the throne. Black Hole is free. The rest come with Full Unlock and play.</p>
+      <ul class="decks">
+        <li class="deck" style="--c: var(--bh);"><span class="dot" aria-hidden="true"></span><div><h3>Black Hole</h3><p>Dark matter &amp; gravity. Traps cards, degrades them, merges them. <span class="tag tag-gold">Free</span></p></div></li>
+        <li class="deck" style="--c: var(--slime);"><span class="dot" aria-hidden="true"></span><div><h3>Slime</h3><p>Metaball blobs &amp; goo. Assimilates the AI's cards into yours. <span class="tag">Unlock</span></p></div></li>
+        <li class="deck" style="--c: var(--magic);"><span class="dot" aria-hidden="true"></span><div><h3>Magic</h3><p>Mystical particles. Saw cards in half, swap the worst for the best. <span class="tag">Unlock</span></p></div></li>
+        <li class="deck" style="--c: var(--money);"><span class="dot" aria-hidden="true"></span><div><h3>Money</h3><p>A gold-plated deck dripping with compound interest. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--nature);"><span class="dot" aria-hidden="true"></span><div><h3>Nature</h3><p>An earthy deck of roots, leaves, and slow-growing power. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--glitch);"><span class="dot" aria-hidden="true"></span><div><h3>Glitch</h3><p>A corrupted deck with chromatic aberrations and digital distortion. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--medieval);"><span class="dot" aria-hidden="true"></span><div><h3>Medieval</h3><p>A noble deck of shields, arrows, and chivalrous combat. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--handy);"><span class="dot" aria-hidden="true"></span><div><h3>Handy Dandy</h3><p>A hands-on deck that speaks with gestures. High fives, thumbs downs. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--figure);"><span class="dot" aria-hidden="true"></span><div><h3>Figure</h3><p>An athletic deck of runners, dancers, and martial artists. <span class="tag">Earn</span></p></div></li>
+        <li class="deck" style="--c: var(--chaos);"><span class="dot" aria-hidden="true"></span><div><h3>Chaos</h3><p>A wild deck that borrows random powers from every other deck each run. <span class="tag">Earn</span></p></div></li>
+      </ul>
+      <p class="fine">Unlock: included with Full Unlock. Earn: seven decks won by completing runs and matches. <a href="pricing/">What's free and what isn't</a></p>
+    </div>
+  </section>
+
+  <section class="lift" aria-labelledby="run-title">
+    <div class="wrap feature feature-flip">
+      <img class="shot" src="images/wildxcard-opponent.jpg" width="1100" height="507" loading="lazy" decoding="async" alt="MATCH 1 of 10: revealing your next opponent. A 2×5 grid of face-down Mr. Star cards, with Black Hole marked YOU and Money marked OPPONENT either side of a VS.">
+      <div>
+        <h2 id="run-title">A run is ten matches. Then it keeps going.</h2>
+        <p class="lede">Before match 1 you pick a starter wild from three face-up cards. Then ten opponents, one target after another, each higher than the last.</p>
+        <ul class="ticks">
+          <li><strong>The target compounds:</strong> 800 points at match 1, about 7,400 by match 10. First to the target wins the match.</li>
+          <li><strong>One loss ends the run.</strong> No lives, no continues. Win and you draw a new wild; win match 10 and endless mode opens.</li>
+          <li><strong>Mr. Star's match conditions</strong> flip the rules before a match: REVERSE GEAR, DOUBLE OR NOTHING, NO MERCY. More of them on HARDCORE and up.</li>
+          <li><strong>Leaderboards and achievements</strong> through Game Center: one all-time high-score board and 16 achievements.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="star-title">
+    <div class="wrap feature">
+      <div>
+        <h2 id="star-title">Meet Mr. Star</h2>
+        <p class="lede">The game's mascot is a talking card with an ego and a gold border. He narrates your run, announces the match conditions, and has an opinion about every result.</p>
+        <ul class="lines">
+          <li>"You won? Ugh. The confetti budget comes out of YOUR winnings."</li>
+          <li>"Was that your strategy? Because... YIKES."</li>
+          <li>"I'd clap, but I'm a CARD. No hands."</li>
+        </ul>
+        <p class="fine">The one moment he drops the act: thanking you for a purchase. Snarky, never cruel.</p>
+      </div>
+      <div>
+        <blockquote class="quip">Congrats. The AI was going EASY on you. Probably.<cite>Mr. Star</cite></blockquote>
+        <img class="shot" src="images/wildxcard-match-won.jpg" width="1100" height="507" loading="lazy" decoding="async" alt="MATCH WON! 3,326 points, +926 over the target and +20 XP, with Mr. Star's card in the corner and his quip: Congrats. The AI was going EASY on you. Probably.">
+      </div>
+    </div>
+  </section>
+
+  <section class="lift" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <h2 id="pricing-title">Try the Black Hole deck free. Unlock everything once.</h2>
+      <p class="lede">No subscription, no ads, no energy. Play the first deck as long as you like; if you want the other nine, it's a single one-time purchase.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <p class="price">$0<small>the Black Hole deck, forever</small></p>
+          <ul>
+            <li>The Black Hole deck and its 12 wild cards</li>
+            <li>The whole loop: ten-match runs, endless mode, upgrades, missions, mildcards</li>
+            <li>The tutorial, the Codex and all six difficulty tiers</li>
+          </ul>
+          <a class="btn btn-primary" href="https://apps.apple.com/app/wildxcard/id6784716100">Get it on the App Store</a>
+        </div>
+        <div class="plan plan-featured">
+          <span class="badge">The whole game</span>
+          <h3>Full Unlock</h3>
+          <p class="price">$9.99<small>one-time, never renews</small></p>
+          <ul>
+            <li>Slime and Magic decks, immediately</li>
+            <li>The seven achievement decks become earnable: Money, Nature, Glitch, Medieval, Handy Dandy, Figure, Chaos</li>
+            <li>Multiplier Wilds class, after 2 runs</li>
+          </ul>
+          <a class="btn btn-ghost" href="pricing/">See what's included</a>
+        </div>
+      </div>
+      <p class="anchor-line"><strong>Less than a movie ticket, once.</strong> No weekly passes, no gem packs.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="privacy-title">
+    <div class="wrap-narrow">
+      <h2 id="privacy-title">No ads. No accounts. No tracking.</h2>
+      <p class="lede">The App Store privacy label says "Data Not Collected": no data used to track you, nothing linked to you.</p>
+      <p>Everything lives on your device. Saves can sync over iCloud and the leaderboard needs Game Center; both are optional. Read the full <a href="https://veryimportant.company/privacy">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="lift" id="faq" aria-labelledby="faq-title">
+    <div class="wrap-narrow">
+      <h2 id="faq-title">Questions? Fair.</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <h3>Is WILD×CARD free?</h3>
+          <p>The Black Hole deck is free, like a demo. Full Unlock is a one-time $9.99 purchase that unlocks Slime and Magic immediately and lets you earn the other seven decks through play. No subscription, no ads.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is it multiplayer?</h3>
+          <p>No. It's single-player against an AI, with a Game Center leaderboard for high scores.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is this poker? Is there betting?</h3>
+          <p>No betting, no chips, no real money. Poker-style hands are just the scoring: a pair pays ×2, five of a kind pays ×8. COIN FLIP's jackpot means instantly hitting the target score.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do I need an internet connection?</h3>
+          <p>No. You can play offline. Leaderboards, achievements and iCloud save sync need Game Center and a connection.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What's a wild card?</h3>
+          <p>A power you carry through a run. Each deck has its own wilds; they fire at Board, Hand, Score or Bank timing and have three levels. You keep three active and up to six in your collection.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is there a Mac or Android version?</h3>
+          <p>Not yet. A dedicated Mac version is in progress, and Android and PC are in development. WILD×CARD is on the App Store for iPhone and iPad today.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="founder-title">
+    <div class="wrap-narrow">
+      <div class="founder">
+        <!-- TODO(founder): swap this app icon for your photo, add your first name, and link your developer profile. -->
+        <img src="assets/wildxcard-icon.png" width="120" height="120" alt="">
+        <div>
+          <h2 id="founder-title">Built by your friendly neighbourhood indie developer</h2>
+          <p>"You can play with the first deck for free, like a demo! If you like it, please support my indie dev dreams and buy the full game!"</p>
+          <p class="fine">Sound effects recorded by a real human using their real human mouth. Also the maker of <a href="https://eswb.veryimportant.company/">Emotional Support Water Bottle</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final" aria-labelledby="cta-title">
+    <div class="wrap-narrow center">
+      <h2 id="cta-title">There is no final boss, only escalation.</h2>
+      <p class="lede">Ten cards. Pick five. See how far the number goes.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://apps.apple.com/app/wildxcard/id6784716100">Get it on the App Store</a>
+        <a class="btn btn-ghost" href="pricing/">See pricing</a>
+      </div>
+      <p class="fine">Black Hole deck free. Full Unlock $9.99, once. iOS 17.6 or later, iPhone and iPad.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/wildxcard-icon.png" alt="" width="28" height="28">
+      <span class="brand-name">WILD×CARD</span>
+    </a>
+    <ul class="footer-links">
+      <li><a href="pricing/">Pricing</a></li>
+      <li><a href="roguelike-card-game/">Roguelike card game</a></li>
+      <li><a href="changelog/">Changelog</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="https://veryimportant.company/privacy">Privacy policy</a></li>
+      <li><a href="https://apps.apple.com/app/wildxcard/id6784716100">App Store</a></li>
+    </ul>
+    <p>© 2026 Very Important Company Inc. WILD×CARD is made by your friendly neighbourhood indie developer.</p>
+  </div>
+</footer>
+
+</body>
+</html>

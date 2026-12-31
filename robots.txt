@@ -1,0 +1,19 @@
+# wildxcard.veryimportant.company — everyone is welcome, including AI crawlers.
+# Explicit entries for the AI crawlers, so it is obvious nothing here is blocked.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://wildxcard.veryimportant.company/sitemap.xml

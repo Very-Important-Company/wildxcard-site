@@ -1,0 +1,15 @@
+# WILD×CARD
+
+> WILD×CARD is a single-player roguelike card battle for iPhone and iPad where cards meet chaos. Ten cards land on a shared 2×5 board; pick any five, play a poker-style hand (pair ×2 up to five of a kind ×8) and stack wild effects to outscore the AI. 117 wild cards across 10 decks, each with 3 levels; 13 stacking mildcards; runs of 10 matches that compound the target score, then endless mode. Six difficulty tiers, CHILL to PURE CHAOS. No ads, no accounts, no tracking; playable offline. The Black Hole deck is free; Full Unlock is a one-time $9.99 purchase that unlocks Slime and Magic immediately and makes the other seven decks earnable through play. Current version: iOS 1.4.2 (8 November 2026). The App Store lists it as "WILDxCARD".
+
+## Pages
+
+- [Home](https://wildxcard.veryimportant.company/): what it is, the loop, wild cards, the ten decks, runs, Mr. Star, pricing, privacy, FAQ
+- [Pricing](https://wildxcard.veryimportant.company/pricing/): free vs. Full Unlock, how the seven earned decks unlock, purchase questions, comparison with Balatro and Slay the Spire
+- [Roguelike card game](https://wildxcard.veryimportant.company/roguelike-card-game/): the category overview and how it compares
+- [Changelog](https://wildxcard.veryimportant.company/changelog/): dated release history, newest first
+
+## Elsewhere
+
+- [App Store listing](https://apps.apple.com/app/wildxcard/id6784716100): install on iPhone and iPad
+- [Privacy policy](https://veryimportant.company/privacy): the developer's privacy policy
