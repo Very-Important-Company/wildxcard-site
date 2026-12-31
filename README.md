@@ -3,7 +3,7 @@
 Marketing site for **WILD×CARD**, a roguelike card battle for iPhone and iPad by Very Important Company Inc.
 Live at https://wildxcard.veryimportant.company
 
-Plain HTML and one stylesheet (`assets/site.css`). No build step, no dependencies, no JavaScript.
+Plain HTML and one stylesheet (`assets/site.css`). No build step. The only JavaScript is the HeyCatch analytics snippet in each page's `<head>`, loaded from esm.sh.
 
 ## Source of truth for content
 
@@ -31,6 +31,10 @@ Each page is a complete HTML file. The header and footer are copied between page
 Structured data (JSON-LD) lives in the `<head>` of `index.html`. Keep the FAQ answers identical to the visible text.
 
 When a new version ships: update `changelog/index.html`, the `version-line` dates, `softwareVersion` in the JSON-LD, and the version in `llms.txt`.
+
+## Analytics
+
+Each page's `<head>` ends with the same HeyCatch `<script type="module">` (install guide: https://heycatch.ai/agents.md), so change it in every file like the header and footer. To update the SDK, replace the version in the esm.sh URL with what `npm view @heycatch/sdk version` prints (npm's `latest` tag, never a prerelease) in all five pages. `404.html` carries it too: GitHub Pages can't redirect, so the SDK on that page is what forwards HeyCatch's short links (`/x`, `/f`, …) to the home page.
 
 ## Preview locally
 

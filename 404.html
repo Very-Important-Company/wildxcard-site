@@ -9,6 +9,23 @@
   <!-- A 404 can be served from any depth of URL, so this page uses root-relative paths. -->
   <link rel="icon" href="/assets/wildxcard-icon.png" type="image/png" sizes="256x256">
   <link rel="stylesheet" href="/assets/site.css">
+
+  <!-- HeyCatch analytics, same block as every other page's <head>; keep the copies identical.
+       Loading it here is also what makes HeyCatch's short links (/x, /f, ...) work: GitHub Pages can't
+       redirect, so they land on this page and the SDK forwards them. -->
+  <script type="module">
+    import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.6';
+
+    analytics.init({
+      projectKey: 'hck_pk_qtB4TLHjht4kATo-SKuj1ApvwG4VHHaB',
+      install: {
+        framework: 'web',
+        agent: 'other', // none of HeyCatch's named coding agents
+      },
+      site: 'landing', // the marketing site; the game is a separate install
+      requestBatching: false, // every navigation here is a full page load
+    });
+  </script>
 </head>
 <body>
 <main id="main">
