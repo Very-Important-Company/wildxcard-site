@@ -25,6 +25,22 @@
   <link rel="icon" href="../assets/wildxcard-icon.png" type="image/png" sizes="256x256">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+
+  <!-- HeyCatch analytics. The same block sits in every page's <head>; keep the copies identical.
+       The version pin is npm's `latest` dist-tag (`npm view @heycatch/sdk version`), never a prerelease. -->
+  <script type="module">
+    import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.6';
+
+    analytics.init({
+      projectKey: 'hck_pk_qtB4TLHjht4kATo-SKuj1ApvwG4VHHaB',
+      install: {
+        framework: 'web',
+        agent: 'other', // none of HeyCatch's named coding agents
+      },
+      site: 'landing', // the marketing site; the game is a separate install
+      requestBatching: false, // every navigation here is a full page load
+    });
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -66,7 +82,7 @@
       <div class="btn-row">
         <a class="btn btn-primary" href="https://apps.apple.com/app/wildxcard/id6784716100">Get it on the App Store</a>
       </div>
-      <p class="fine">Black Hole deck free. Full Unlock $9.99, one-time. No data used to track you.</p>
+      <p class="fine">Black Hole deck free. Full Unlock $9.99, one-time.</p>
     </div>
   </section>
 
@@ -198,7 +214,7 @@
       <div class="btn-row">
         <a class="btn btn-primary" href="https://apps.apple.com/app/wildxcard/id6784716100">Get it on the App Store</a>
       </div>
-      <p class="fine">Black Hole deck free. Full Unlock $9.99, once. No subscription, no ads, no data used to track you.</p>
+      <p class="fine">Black Hole deck free. Full Unlock $9.99, once. No subscription, no ads.</p>
     </div>
   </section>
 
